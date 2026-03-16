@@ -20,17 +20,3 @@
 - `script.js`：游戏逻辑与渲染
 
 ---
-
-如果要把它上传到 GitHub：
-
-```bash
-cd "C:/Users/pc/OneDrive/Desktop"
-git init
-git add .
-git commit -m "Initial commit: pixel snake game"
-# 在 GitHub 上创建一个新仓库，然后复制远程地址
-git remote add origin <YOUR_GIT_URL>
-git push -u origin main
-```
-
-如果还没安装 Git，可以先从 https://git-scm.com/ 下载并安装。
