@@ -1,0 +1,9 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore node stuff (if ever used)
+node_modules/
+
+# Ignore editor settings
+.vscode/
